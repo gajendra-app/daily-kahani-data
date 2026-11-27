@@ -1,6 +1,231 @@
 {
   "quotes": [
     {
+    "id": "hi_quote_261210",
+    "text": "सफलता उन्हीं को मिलती है जो मुश्किलों के सामने हार नहीं मानते।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-10",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261209",
+    "text": "हर नया दिन अपने सपनों को पूरा करने का एक नया अवसर लेकर आता है।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800&q=80",
+    "date": "2026-12-09",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261208",
+    "text": "मेहनत इतनी खामोशी से करो कि सफलता शोर मचा दे।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=800&q=80",
+    "date": "2026-12-08",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261207",
+    "text": "जो व्यक्ति खुद पर विश्वास रखता है, वह हर कठिनाई को पार कर सकता है।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80",
+    "date": "2026-12-07",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261206",
+    "text": "हार तभी होती है जब आप कोशिश करना छोड़ देते हैं।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800&q=80",
+    "date": "2026-12-06",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261205",
+    "text": "समय और मेहनत का सही उपयोग ही सफलता की असली चाबी है।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1500534623283-312aade485b7?w=800&q=80",
+    "date": "2026-12-05",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261204",
+    "text": "अपने लक्ष्य पर ध्यान रखो, रास्ते की परेशानियों पर नहीं।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1497250681960-ef046c08a56e?w=800&q=80",
+    "date": "2026-12-04",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261203",
+    "text": "छोटे-छोटे कदम ही एक दिन बड़ी मंजिल तक पहुंचाते हैं।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1472396961693-142e6e269027?w=800&q=80",
+    "date": "2026-12-03",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261202",
+    "text": "मुश्किल रास्ते अक्सर खूबसूरत मंजिलों तक ले जाते हैं।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=800&q=80",
+    "date": "2026-12-02",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261201",
+    "text": "खुद को बेहतर बनाने में समय लगाओ, दूसरों से तुलना करने में नहीं।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-01",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261130",
+    "text": "सपनों को पूरा करने के लिए हौसले को कभी कमजोर मत होने दो।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800&q=80",
+    "date": "2026-11-30",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261129",
+    "text": "जो आज मेहनत करता है, वही कल अपनी किस्मत बदलता है।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=800&q=80",
+    "date": "2026-11-29",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261128",
+    "text": "जीतने का मजा तभी आता है जब हारने का डर खत्म हो जाता है।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80",
+    "date": "2026-11-28",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261127",
+    "text": "अपनी सोच को ऊंचा रखो, सफलता खुद तुम्हारा रास्ता खोज लेगी।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800&q=80",
+    "date": "2026-11-27",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261126",
+    "text": "हर असफलता अपने साथ सफलता का एक नया सबक लेकर आती है।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1500534623283-312aade485b7?w=800&q=80",
+    "date": "2026-11-26",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261125",
+    "text": "जिस दिन आपने खुद पर भरोसा करना सीख लिया, उस दिन जीत आपकी होगी।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1497250681960-ef046c08a56e?w=800&q=80",
+    "date": "2026-11-25",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261124",
+    "text": "सफलता का कोई शॉर्टकट नहीं होता, इसका रास्ता मेहनत से होकर जाता है।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1472396961693-142e6e269027?w=800&q=80",
+    "date": "2026-11-24",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261123",
+    "text": "अपने डर से आगे बढ़ो, क्योंकि उसके पार ही तुम्हारी असली जीत है।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=800&q=80",
+    "date": "2026-11-23",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261122",
+    "text": "बड़ा बनने के लिए पहले बड़े सपने देखने की हिम्मत रखनी पड़ती है।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-11-22",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261121",
+    "text": "कठिन समय आपकी ताकत और धैर्य दोनों की परीक्षा लेता है।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800&q=80",
+    "date": "2026-11-21",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261120",
+    "text": "हर सुबह खुद से एक वादा करो कि कल से बेहतर आज बनना है।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=800&q=80",
+    "date": "2026-11-20",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261119",
+    "text": "मंजिल उन्हीं को मिलती है जिनके सपनों में जान होती है।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80",
+    "date": "2026-11-19",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261118",
+    "text": "अपनी मेहनत पर भरोसा रखो, वक्त आने पर परिणाम जरूर मिलेगा।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800&q=80",
+    "date": "2026-11-18",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261117",
+    "text": "जो इंसान गिरकर फिर उठता है, वही असली विजेता कहलाता है।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1500534623283-312aade485b7?w=800&q=80",
+    "date": "2026-11-17",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261116",
+    "text": "आज का संघर्ष ही आने वाले कल की सफलता की नींव है।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1497250681960-ef046c08a56e?w=800&q=80",
+    "date": "2026-11-16",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+    {
       "id": "hi_quote_261115",
       "text": "सपने तभी सच होते हैं जब उन्हें पूरा करने के लिए हर दिन मेहनत की जाती है।",
       "author": "अज्ञात",
