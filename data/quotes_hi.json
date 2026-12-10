@@ -1,6 +1,96 @@
 {
   "quotes": [
     {
+    "id": "hi_quote_261220",
+    "text": "सपने वही सच होते हैं जिनके लिए इंसान हर दिन मेहनत करता है।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-20",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261219",
+    "text": "हार तब नहीं होती जब आप गिर जाते हैं, हार तब होती है जब आप उठने से इनकार कर देते हैं।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-19",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261218",
+    "text": "अपने लक्ष्य पर विश्वास रखो, रास्ते अपने आप बनते चले जाएंगे।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-18",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261217",
+    "text": "छोटी-छोटी कोशिशें ही एक दिन बड़ी सफलता की कहानी लिखती हैं।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-17",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261216",
+    "text": "मुश्किल रास्ते अक्सर खूबसूरत मंजिलों तक लेकर जाते हैं।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-16",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261215",
+    "text": "जिस दिन आपने खुद पर भरोसा करना सीख लिया, उसी दिन आपकी जीत शुरू हो गई।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-15",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261214",
+    "text": "समय बदलने का इंतजार मत करो, अपनी मेहनत से समय बदल दो।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-14",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261213",
+    "text": "सफलता का कोई शॉर्टकट नहीं होता, हर मंजिल मेहनत मांगती है।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-13",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261212",
+    "text": "अगर इरादे मजबूत हों तो कोई भी बाधा आपको आगे बढ़ने से नहीं रोक सकती।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-12",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261211",
+    "text": "हर सुबह एक नया अवसर लेकर आती है, बस उसे पहचानने की जरूरत है।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-11",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+    {
     "id": "hi_quote_261210",
     "text": "सफलता उन्हीं को मिलती है जो मुश्किलों के सामने हार नहीं मानते।",
     "author": "अज्ञात",
