@@ -1,6 +1,186 @@
 {
   "quotes": [
     {
+    "id": "en_quote_261220",
+    "text": "With the new day comes new strength and new thoughts.",
+    "author": "Eleanor Roosevelt",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-20",
+    "category": "Motivation",
+    "language": "en"
+  },
+  {
+    "id": "en_quote_261219",
+    "text": "Success is walking from failure to failure with no loss of enthusiasm.",
+    "author": "Winston Churchill",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-19",
+    "category": "Motivation",
+    "language": "en"
+  },
+  {
+    "id": "en_quote_261218",
+    "text": "You are never too old to set another goal or to dream a new dream.",
+    "author": "C. S. Lewis",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-18",
+    "category": "Motivation",
+    "language": "en"
+  },
+  {
+    "id": "en_quote_261217",
+    "text": "Don't limit your challenges. Challenge your limits.",
+    "author": "Jerry Dunn",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-17",
+    "category": "Motivation",
+    "language": "en"
+  },
+  {
+    "id": "en_quote_261216",
+    "text": "Success usually comes to those who are too busy to be looking for it.",
+    "author": "Henry David Thoreau",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-16",
+    "category": "Motivation",
+    "language": "en"
+  },
+  {
+    "id": "en_quote_261215",
+    "text": "Push yourself, because no one else is going to do it for you.",
+    "author": "Unknown",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-15",
+    "category": "Motivation",
+    "language": "en"
+  },
+  {
+    "id": "en_quote_261214",
+    "text": "The only way to achieve the impossible is to believe it is possible.",
+    "author": "Charles Kingsleigh",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-14",
+    "category": "Motivation",
+    "language": "en"
+  },
+  {
+    "id": "en_quote_261213",
+    "text": "Start where you are. Use what you have. Do what you can.",
+    "author": "Arthur Ashe",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-13",
+    "category": "Motivation",
+    "language": "en"
+  },
+  {
+    "id": "en_quote_261212",
+    "text": "Great achievements require great perseverance.",
+    "author": "Unknown",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-12",
+    "category": "Motivation",
+    "language": "en"
+  },
+  {
+    "id": "en_quote_261211",
+    "text": "Your limitation—it's only your imagination.",
+    "author": "Unknown",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-11",
+    "category": "Motivation",
+    "language": "en"
+  },
+  {
+    "id": "en_quote_261210",
+    "text": "The future depends on what you do today.",
+    "author": "Mahatma Gandhi",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-10",
+    "category": "Motivation",
+    "language": "en"
+  },
+  {
+    "id": "en_quote_261209",
+    "text": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
+    "author": "Winston Churchill",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-09",
+    "category": "Motivation",
+    "language": "en"
+  },
+  {
+    "id": "en_quote_261208",
+    "text": "Act as if what you do makes a difference. It does.",
+    "author": "William James",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-08",
+    "category": "Motivation",
+    "language": "en"
+  },
+  {
+    "id": "en_quote_261207",
+    "text": "Dream big and dare to fail.",
+    "author": "Norman Vaughan",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-07",
+    "category": "Motivation",
+    "language": "en"
+  },
+  {
+    "id": "en_quote_261206",
+    "text": "The harder you work for something, the greater you'll feel when you achieve it.",
+    "author": "Unknown",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-06",
+    "category": "Motivation",
+    "language": "en"
+  },
+  {
+    "id": "en_quote_261205",
+    "text": "Don't watch the clock; do what it does. Keep going.",
+    "author": "Sam Levenson",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-05",
+    "category": "Motivation",
+    "language": "en"
+  },
+  {
+    "id": "en_quote_261204",
+    "text": "The secret of getting ahead is getting started.",
+    "author": "Mark Twain",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-04",
+    "category": "Motivation",
+    "language": "en"
+  },
+  {
+    "id": "en_quote_261203",
+    "text": "It always seems impossible until it's done.",
+    "author": "Nelson Mandela",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-03",
+    "category": "Motivation",
+    "language": "en"
+  },
+  {
+    "id": "en_quote_261202",
+    "text": "Believe you can and you're halfway there.",
+    "author": "Theodore Roosevelt",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-02",
+    "category": "Motivation",
+    "language": "en"
+  },
+  {
+    "id": "en_quote_261201",
+    "text": "Great things are done by a series of small things brought together.",
+    "author": "Vincent van Gogh",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-01",
+    "category": "Motivation",
+    "language": "en"
+  },
+    {
     "id": "en_quote_261130",
     "text": "Success is the sum of small efforts repeated day in and day out.",
     "author": "Robert Collier",
