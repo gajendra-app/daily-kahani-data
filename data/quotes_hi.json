@@ -1,6 +1,105 @@
 {
   "quotes": [
     {
+    "id": "hi_quote_261231",
+    "text": "जीवन में सफलता उसी को मिलती है जो हार मानने के बजाय हर असफलता से कुछ नया सीखता है।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=800&q=80",
+    "date": "2026-12-31",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261230",
+    "text": "अपनी मंजिल पाने के लिए कदम छोटे हों तो भी कोई बात नहीं, बस रुकना मत।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+    "date": "2026-12-30",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261229",
+    "text": "मुश्किल रास्ते अक्सर खूबसूरत मंजिलों तक पहुँचाते हैं।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800&q=80",
+    "date": "2026-12-29",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261228",
+    "text": "खुद पर विश्वास रखो, क्योंकि तुम्हारी सबसे बड़ी ताकत तुम्हारा आत्मविश्वास है।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800&q=80",
+    "date": "2026-12-28",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261227",
+    "text": "समय बदलने का इंतजार मत करो, अपनी मेहनत से समय को बदलने की कोशिश करो।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=800&q=80",
+    "date": "2026-12-27",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261226",
+    "text": "हर सुबह एक नया अवसर लेकर आती है, बस उसे पहचानने की हिम्मत रखो।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80",
+    "date": "2026-12-26",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261225",
+    "text": "मेहनत कभी बेकार नहीं जाती, उसका फल सही समय पर जरूर मिलता है।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=800&q=80",
+    "date": "2026-12-25",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261224",
+    "text": "जो अपने डर से आगे बढ़ना सीख लेता है, वही अपने सपनों को सच कर पाता है।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=800&q=80",
+    "date": "2026-12-24",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261223",
+    "text": "बड़ी उपलब्धियाँ एक दिन में नहीं मिलतीं, वे रोज की छोटी कोशिशों से बनती हैं।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800&q=80",
+    "date": "2026-12-23",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261222",
+    "text": "अपनी सोच को सकारात्मक रखो, क्योंकि वही तुम्हारे कदमों को सही दिशा देती है।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&q=80",
+    "date": "2026-12-22",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+  {
+    "id": "hi_quote_261221",
+    "text": "सफलता पाने के लिए सबसे पहले खुद पर भरोसा करना सीखो।",
+    "author": "अज्ञात",
+    "banner_url": "https://images.unsplash.com/photo-1500534623283-312aade485b7?w=800&q=80",
+    "date": "2026-12-21",
+    "category": "प्रेरणा",
+    "language": "hi"
+  },
+    {
     "id": "hi_quote_261220",
     "text": "सपने वही सच होते हैं जिनके लिए इंसान हर दिन मेहनत करता है।",
     "author": "अज्ञात",
